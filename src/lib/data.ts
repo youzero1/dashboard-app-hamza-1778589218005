@@ -1,0 +1,173 @@
+import { StatCardData, ActivityItem, ChartDataPoint, UserRow } from '@/types';
+
+export const statsData: StatCardData[] = [
+  {
+    id: '1',
+    title: 'Total Revenue',
+    value: '$45,231',
+    change: 12.5,
+    changeLabel: 'vs last month',
+    icon: 'dollar-sign',
+    color: 'primary',
+  },
+  {
+    id: '2',
+    title: 'Active Users',
+    value: '2,345',
+    change: 8.2,
+    changeLabel: 'vs last month',
+    icon: 'users',
+    color: 'success',
+  },
+  {
+    id: '3',
+    title: 'New Orders',
+    value: '1,247',
+    change: -3.1,
+    changeLabel: 'vs last month',
+    icon: 'shopping-cart',
+    color: 'warning',
+  },
+  {
+    id: '4',
+    title: 'Bounce Rate',
+    value: '24.5%',
+    change: -5.4,
+    changeLabel: 'vs last month',
+    icon: 'activity',
+    color: 'danger',
+  },
+];
+
+export const revenueData: ChartDataPoint[] = [
+  { label: 'Jan', value: 4000 },
+  { label: 'Feb', value: 3000 },
+  { label: 'Mar', value: 5000 },
+  { label: 'Apr', value: 4500 },
+  { label: 'May', value: 6000 },
+  { label: 'Jun', value: 5500 },
+  { label: 'Jul', value: 7000 },
+  { label: 'Aug', value: 6500 },
+  { label: 'Sep', value: 8000 },
+  { label: 'Oct', value: 7500 },
+  { label: 'Nov', value: 9000 },
+  { label: 'Dec', value: 8500 },
+];
+
+export const trafficData: ChartDataPoint[] = [
+  { label: 'Direct', value: 35 },
+  { label: 'Organic', value: 28 },
+  { label: 'Referral', value: 18 },
+  { label: 'Social', value: 12 },
+  { label: 'Email', value: 7 },
+];
+
+export const activityData: ActivityItem[] = [
+  {
+    id: '1',
+    user: 'Sarah Chen',
+    action: 'created a new project',
+    target: 'Marketing Campaign Q1',
+    time: '2 minutes ago',
+    avatar: 'SC',
+  },
+  {
+    id: '2',
+    user: 'James Wilson',
+    action: 'updated the status of',
+    target: 'Bug Fix #1234',
+    time: '15 minutes ago',
+    avatar: 'JW',
+  },
+  {
+    id: '3',
+    user: 'Emily Rodriguez',
+    action: 'commented on',
+    target: 'Design System v2',
+    time: '1 hour ago',
+    avatar: 'ER',
+  },
+  {
+    id: '4',
+    user: 'Michael Park',
+    action: 'deployed',
+    target: 'Production Release v3.2',
+    time: '3 hours ago',
+    avatar: 'MP',
+  },
+  {
+    id: '5',
+    user: 'Lisa Thompson',
+    action: 'invited',
+    target: '3 new team members',
+    time: '5 hours ago',
+    avatar: 'LT',
+  },
+];
+
+export const usersData: UserRow[] = [
+  {
+    id: '1',
+    name: 'Sarah Chen',
+    email: 'sarah.chen@example.com',
+    role: 'Admin',
+    status: 'active',
+    lastActive: '2 min ago',
+  },
+  {
+    id: '2',
+    name: 'James Wilson',
+    email: 'james.wilson@example.com',
+    role: 'Editor',
+    status: 'active',
+    lastActive: '15 min ago',
+  },
+  {
+    id: '3',
+    name: 'Emily Rodriguez',
+    email: 'emily.r@example.com',
+    role: 'Viewer',
+    status: 'active',
+    lastActive: '1 hr ago',
+  },
+  {
+    id: '4',
+    name: 'Michael Park',
+    email: 'michael.park@example.com',
+    role: 'Editor',
+    status: 'inactive',
+    lastActive: '2 days ago',
+  },
+  {
+    id: '5',
+    name: 'Lisa Thompson',
+    email: 'lisa.t@example.com',
+    role: 'Admin',
+    status: 'active',
+    lastActive: '5 hr ago',
+  },
+  {
+    id: '6',
+    name: 'David Kim',
+    email: 'david.kim@example.com',
+    role: 'Viewer',
+    status: 'inactive',
+    lastActive: '1 week ago',
+  },
+  {
+    id: '7',
+    name: 'Anna Martinez',
+    email: 'anna.m@example.com',
+    role: 'Editor',
+    status: 'active',
+    lastActive: '30 min ago',
+  },
+  {
+    id: '8',
+    name: 'Robert Brown',
+    email: 'robert.b@example.com',
+    role: 'Viewer',
+    status: 'active',
+    lastActive: '3 hr ago',
+  },
+];
